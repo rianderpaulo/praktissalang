@@ -11,6 +11,6 @@
 
 <body>
     <textarea name="t" placeholder="Type here....."></textarea>
-    <button> speak</button>
+    <button onclick="speechSynthesis.speak(new SpeechSynthesisUtterance(t.value))">🔈 speak</button>
 </body>
 </html>
