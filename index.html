@@ -10,7 +10,17 @@
 </head>
 
 <body>
-    <textarea name="t" placeholder="Type here....."></textarea>
-    <button onclick="speechSynthesis.speak(new SpeechSynthesisUtterance(t.value))">🔈 speak</button>
+    <textarea name="t" placeholder="Type here..."></textarea>
+    <button onclick="speakText()">🔊 Speak</button>
+
+    <script>
+
+        function speakText() {
+            const textarea = document.getElementsByName('t')[0];
+            const utterance = new SpeechSynthesisUtterance(textarea.value);
+            speechSynthesis.speak(utterance);
+        }
+    </script>
 </body>
-</html>
+
+</html> 
